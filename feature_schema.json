@@ -1,0 +1,72 @@
+{
+  "model_name": "ridge_used_car_price_india",
+  "model_version": "1.0.0",
+  "target_column": "price",
+  "target_transform": "log1p",
+  "inverse_transform": "expm1",
+  "feature_columns": [
+    "brand",
+    "year",
+    "km_driven",
+    "fuel",
+    "transmission",
+    "owner",
+    "engine_cc"
+  ],
+  "numeric_columns": [
+    "year",
+    "km_driven",
+    "engine_cc"
+  ],
+  "categorical_columns": [
+    "brand",
+    "fuel",
+    "transmission",
+    "owner"
+  ],
+  "engineered_columns": [
+    "car_age"
+  ],
+  "model_input_features": [
+    "year",
+    "km_driven",
+    "engine_cc",
+    "car_age",
+    "brand_Datsun",
+    "brand_Ford",
+    "brand_Honda",
+    "brand_Hyundai",
+    "brand_Kia",
+    "brand_MG",
+    "brand_Mahindra",
+    "brand_Maruti_Suzuki",
+    "brand_Nissan",
+    "brand_Renault",
+    "brand_Skoda",
+    "brand_Tata",
+    "brand_Toyota",
+    "brand_Volkswagen",
+    "fuel_CNG",
+    "fuel_Diesel",
+    "fuel_Electric",
+    "fuel_LPG",
+    "fuel_Petrol",
+    "transmission_Automatic",
+    "transmission_Manual",
+    "owner_First",
+    "owner_Fourth_&_Above",
+    "owner_Second",
+    "owner_Third"
+  ],
+  "train_test_split": {
+    "test_size": 0.2,
+    "random_state": 42
+  },
+  "best_alpha": 0.1,
+  "metrics": {
+    "train_mae": 49236.10110825693,
+    "test_mae": 52101.86248550949,
+    "train_r2": 0.6906922919102315,
+    "test_r2": 0.6940629741210775
+  }
+}

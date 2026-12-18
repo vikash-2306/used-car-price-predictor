@@ -1,0 +1,31 @@
+# Model artifacts (>10 MB - use Git LFS or document download)
+model.pkl
+
+# SQLite prediction database
+predictions.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.env
+.pytest_cache/
+.coverage
+.ruff_cache/
+
+# Node
+node_modules/
+dist/
+frontend/dist/
+frontend/.vite/
+*.log
+payload.json
+
+# Data
+data/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
